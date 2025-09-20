@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    padding: 11px;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-rows: repeat(4,1fr);
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: repeat(4,55%);
+    
+    
+}
+.div1{
+    padding: 35px
+}
+.div1 img{
+    width: 100%;
+    height: 100%;
+}
+.diff1{
+    grid-column: 1/4;
+}
+.diff2{
+    grid-column:4 ;
+    grid-row: 1/3;
+}
+.diff3{
+    grid-column:1/3;
+    grid-row: 3/5;   
+}
+
+.diff4{
+    grid-column: 4/7;
+}
+.diff5{
+    grid-column: 4/6;
+}
+
+.div0{
+    background-image: url(../images/Tom\ And\ Jerry\ Characters\ Cartoons\ With\ Text\ Logo\ PNG.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div2{
+    background-image: url(../images/00129b2d-2eec-4b1e-be92-8e0202e22e5e.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div3{
+    background-image: url(../images/0cb0a82d-ca60-4f58-946b-e0241eae6659.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div4{
+    background-image: url(../images/15031d4d-8b48-4376-8a14-b3a695e172cb.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div5{
+    background-image: url(../images/2f5ef32f-51e0-4676-8f0b-ba0adbd0a5ce.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div6{
+    background-image: url(../images/7e97ebea-8b4a-4f97-9074-626655c72ee2.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div7{
+    background-image: url(../images/9e31098b-5077-4a40-b8f8-d2510c7bee41.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div8{
+    background-image: url(../images/e22ea4a7-f828-44d0-85ee-6691473fd696.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div9{
+    background-image: url(../images/e7b8964d-6485-4a63-94dc-a41d9b4c999c.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div10{
+    background-image: url(../images/Meme.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div11{
+    background-image: url(../images/Secret\ Prince\ -Jaeyong-\ _\ Артбуки\,\ Рисунки\ диснея\,\ Милые\ рисунки.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div12{
+    background-image: url(../images/Tom\ and\ Jerry.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div13{
+    background-image: url(../images/𝚃𝚘𝚖\ 𝚊𝚗𝚍\ 𝙹𝚎𝚛𝚛𝚢3.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div14{
+    background-image: url(../images/Tom\ and\ Jerry2.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.div15{
+    background-image: url(../images/Tom.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+
